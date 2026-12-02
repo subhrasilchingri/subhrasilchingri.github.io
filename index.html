@@ -611,6 +611,21 @@
   @media (max-width: 480px) {
     .nav-links { display: none; }
   }
+
+  .hero-bio {
+  max-width: 36rem;          /* about 70 characters per line, easy to read */
+}
+.hero-bio p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;             /* avoids wide gaps between words */
+  -webkit-hyphens: auto;
+  line-height: 1.8;
+  margin: 0 0 1rem;
+}
+.hero-bio p:last-child {
+  margin-bottom: 0;
+}
 </style>
 </head>
 <body>
@@ -631,17 +646,25 @@
 <!-- HERO -->
 <section id="home">
   <div class="hero-text">
-    <p class="hero-eyebrow">PhD Economics · IIT Delhi</p>
+    <p class="hero-eyebrow">Assistant Professor of Economics · University of Southampton Delhi</p>
     <h1 class="hero-name">Subhrasil<br><em>Chingri</em></h1>
-    <p class="hero-bio">
-      As robots take on more of the work once done by people, who gains, who loses, and what happens to growth? My research takes up these questions using growth theory and quantitative macroeconomics. I study automation and the labour share, the role of human capital and demography, gender gaps, and environmental outcomes. I am an Assistant Professor of Economics at the University of Southampton Delhi and hold a PhD from IIT Delhi.
-    </p>
+
+    <div class="hero-bio">
+      <p>
+        As robots take on more of the work once done by people, who gains, who loses, and what happens to growth? My research takes up these questions using the tools of macroeconomics and growth theory. I study automation and the labour share, the role of human capital and demography, gender gaps, and environmental outcomes.
+      </p>
+      <p>
+        I am an Assistant Professor of Economics at the University of Southampton Delhi, and I received my PhD from IIT Delhi.
+      </p>
+    </div>
+
     <div class="hero-tags">
       <span class="tag">Macroeconomics</span>
       <span class="tag">Growth Theory</span>
       <span class="tag">Automation</span>
-      <span class="tag">Environmental Economics</span>
       <span class="tag">Labor Markets</span>
+      <span class="tag">Gender &amp; Inequality</span>
+      <span class="tag">Environmental Economics</span>
     </div>
     <div class="hero-cta">
       <a class="btn-primary" href="#research">View Research</a>
